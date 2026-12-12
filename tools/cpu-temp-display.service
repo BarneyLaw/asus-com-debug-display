@@ -1,0 +1,12 @@
+[Unit]
+Description=Stream CPU package temperature to ESP32-C6 COM_DEBUG 7-segment display
+After=default.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 %h/asus-com-debug-display/tools/cpu_temp_daemon.py /dev/ttyACM0
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target
