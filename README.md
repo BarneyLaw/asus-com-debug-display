@@ -4,7 +4,7 @@ An external 2-digit 7-segment POST code and CPU temperature display for ASUS mot
 
 Built and verified on an **ASUS ROG Strix Z890-A** using an **ESP32-C6** and a **5621AS** 2-digit Common Cathode 7-segment display.
 
-> **Compatibility:** This project works only with ASUS motherboards that have a `COM_DEBUG` header streaming 3.3V TTL UART Port 80 POST codes (`SOUTC_P80`, 115200 8N1). Differences in POST code tables between ASUS models do not affect the hardware or firmware—refer to your motherboard manual for code definitions.
+> **Compatibility:** This project works only with ASUS motherboards that have a `COM_DEBUG` header streaming 3.3V TTL UART Port 80 POST codes (`SOUTC_P80`, 115200 8N1). Differences in POST code tables between ASUS models do not affect the hardware or firmware,instead refer to your motherboard manual for code definitions.
 
 ---
 
